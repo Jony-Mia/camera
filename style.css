@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    background: #111;
+    color: #f5f5f5;
+}
+
+.app-shell {
+    width: min(720px, 100%);
+    padding: 24px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 1.7rem;
+}
+.fa-square{
+    color: red;
+}
+video {
+    width: 100%;
+    max-height: 60vh;
+    background: #000;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.controls {
+    margin-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+button,
+a.download-button {
+    border: none;
+    padding: 12px 18px;
+    font-size: 1rem;
+    border-radius: 999px;
+    cursor: pointer;
+    color: #111;
+    background: #f5f5f5;
+    text-decoration: none;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+a.download-button {
+    background: #4caf50;
+    color: #fff;
+}
+/**
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    background: #111;
+    color: #f5f5f5;
+}
+
+.app-shell {
+    width: min(720px, 100%);
+    padding: 24px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 1.7rem;
+}
+.fa-square{
+    color: red;
+}
+video {
+    width: 100%;
+    max-height: 60vh;
+    background: #000;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.controls {
+    margin-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+button,
+a.download-button {
+    border: none;
+    padding: 12px 18px;
+    font-size: 1rem;
+    border-radius: 999px;
+    cursor: pointer;
+    color: #111;
+    background: #f5f5f5;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+a.download-button {
+    background: #4caf50;
+    color: #fff;
+}
+
+.photo-preview {
+    margin-top: 18px;
+    width: 100%;
+    max-height: 40vh;
+    border-radius: 12px;
+    object-fit: contain;
+    border: 2px solid rgba(255,255,255,0.12);
+}
+
+*/
